@@ -1,5 +1,3 @@
-import itertools
-import re
 
 
 def get_pattern_length(barcode):
